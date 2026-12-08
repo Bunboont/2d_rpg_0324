@@ -22,6 +22,7 @@ public class CameraController : MonoBehaviour
     void Start()
     {
         cam = Camera.main;    
+        target = MapManeger.instance.Player.transform;
     }
 
     // Update is called once per frame

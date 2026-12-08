@@ -19,6 +19,8 @@ public class MapManeger : MonoBehaviour
     void Awake()
     {
         instance = this;
+
+        player = FindPlayer();
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -32,4 +34,10 @@ public class MapManeger : MonoBehaviour
     {
         
     }
+    
+    public Player FindPlayer()
+    {
+        return FindAnyObjectByType<Player>();
+    }
+
 }
