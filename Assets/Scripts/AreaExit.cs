@@ -6,7 +6,7 @@ public class AreaExit : MonoBehaviour
 {
     [SerializeField]
     private GameObject spawnPoint;
-    private GameObject SpawnPoint { get { return spawnPoint; } }
+    public GameObject SpawnPoint { get { return spawnPoint; } }
 
     [SerializeField]
     private string newScene;

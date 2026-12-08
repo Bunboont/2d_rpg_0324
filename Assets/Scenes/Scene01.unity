@@ -11153,6 +11153,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 8732619214699610710, guid: d5a43bdf3ef0db543842f6496a58c081, type: 3}
   m_PrefabInstance: {fileID: 2133639312941712173}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133639312941712175 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5395275811200535877, guid: d5a43bdf3ef0db543842f6496a58c081, type: 3}
+  m_PrefabInstance: {fileID: 2133639312941712173}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df2a041e224db5245841d368724674b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AreaExit
 --- !u!1001 &3524714743446903483
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11165,6 +11176,14 @@ PrefabInstance:
       propertyPath: theMap
       value: 
       objectReference: {fileID: 594837643}
+    - target: {fileID: -5561179305219228, guid: 2c6726c84a2ee0e42b14c650443cadf1, type: 3}
+      propertyPath: areaExits.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -5561179305219228, guid: 2c6726c84a2ee0e42b14c650443cadf1, type: 3}
+      propertyPath: 'areaExits.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2133639312941712175}
     - target: {fileID: 3919249828840826564, guid: 2c6726c84a2ee0e42b14c650443cadf1, type: 3}
       propertyPath: m_Enabled
       value: 1
