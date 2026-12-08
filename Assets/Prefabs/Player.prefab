@@ -170,7 +170,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1dc18ad6b407764d8d82b5ee2d9fcd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
-  rd: {fileID: 0}
+  rb: {fileID: 0}
   moveAction:
     m_Name: Move
     m_Type: 0
@@ -182,4 +182,4 @@ MonoBehaviour:
     m_Flags: 0
     m_Priority: 0
   moveValue: {x: 0, y: 0}
-  moveSpeed: 0
+  moveSpeed: 5
